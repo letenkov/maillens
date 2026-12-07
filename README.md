@@ -70,8 +70,7 @@ make version
 
 ## Документация проекта
 
-- [ROADMAP.md](ROADMAP.md) — этапы и текущий статус.
-- [IMPLEMENTATION_PLAN.md](IMPLEMENTATION_PLAN.md) — требования, 41 задача, критерии приёмки и каталог отчётов.
-- [IMPLEMENTATION_STATE.md](IMPLEMENTATION_STATE.md) — фактическое состояние реализации.
+- [Дорожная карта](ROADMAP.md) — этапы и ссылки на задачи, критерии и статус каждой версии.
+- [Общие требования MVP](docs/README.md) — архитектура, данные, CLI, безопасность и проверки.
+- [История изменений](CHANGELOG.md) — выпущенные изменения.
 - [AGENTS.md](AGENTS.md) — правила работы Codex.
-- [CHANGELOG.md](CHANGELOG.md) — история реализованных изменений.
